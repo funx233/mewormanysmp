@@ -2,10 +2,6 @@
   "schemaVersion": 2,
   "name": "Mewormany SMP",
   "version": "v1.0.0",
-  "delete": [
-    "mods/*living*wind*client*",
-    "config/livingwind-clientedition-*.toml"
-  ],
   "files": [
     {
       "path": "config/MouseTweaks.cfg",
@@ -2993,14 +2989,38 @@
       "deflated": true
     },
     {
+      "path": "config/livingwind-clientedition-client.toml",
+      "sha256": "3babbf4eaf4704a9c5c0d1ae090bd60969758b7a83f59f8174edce7b9a4f182d",
+      "size": 26773,
+      "overwrite": true,
+      "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
+      "range": [
+        1056331,
+        1065010
+      ],
+      "deflated": true
+    },
+    {
+      "path": "config/livingwind-clientedition-wind.toml",
+      "sha256": "8ff2105b7c94241f5e0876f714399359039bbf607d599fb739abfd4a412db199",
+      "size": 6346,
+      "overwrite": true,
+      "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
+      "range": [
+        1065092,
+        1067280
+      ],
+      "deflated": true
+    },
+    {
       "path": "config/livingwind-common.toml",
       "sha256": "f2acb17713bcb1a0290a94921290804e4ef8061ad430f7ba37c37799c09b2e42",
       "size": 23751,
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1056317,
-        1063784
+        1067350,
+        1074817
       ],
       "deflated": true
     },
@@ -3011,8 +3031,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1063871,
-        1064215
+        1074904,
+        1075248
       ],
       "deflated": true
     },
@@ -3023,8 +3043,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1064279,
-        1064317
+        1075312,
+        1075350
       ],
       "deflated": true
     },
@@ -3035,8 +3055,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1064385,
-        1065390
+        1075418,
+        1076423
       ],
       "deflated": true
     },
@@ -3047,8 +3067,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1065458,
-        1065953
+        1076491,
+        1076986
       ],
       "deflated": true
     },
@@ -3059,8 +3079,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1066022,
-        1066111
+        1077055,
+        1077144
       ],
       "deflated": true
     },
@@ -3071,8 +3091,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1066186,
-        1067759
+        1077219,
+        1078792
       ],
       "deflated": true
     },
@@ -3083,8 +3103,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1067828,
-        1069014
+        1078861,
+        1080047
       ],
       "deflated": true
     },
@@ -3095,8 +3115,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1069083,
-        1069615
+        1080116,
+        1080648
       ],
       "deflated": true
     },
@@ -3107,8 +3127,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1069679,
-        1069938
+        1080712,
+        1080971
       ],
       "deflated": true
     },
@@ -3119,8 +3139,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1070000,
-        1070158
+        1081033,
+        1081191
       ],
       "deflated": true
     },
@@ -3131,8 +3151,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1070226,
-        1070566
+        1081259,
+        1081599
       ],
       "deflated": true
     },
@@ -3143,8 +3163,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1070634,
-        1071144
+        1081667,
+        1082177
       ],
       "deflated": true
     },
@@ -3155,8 +3175,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1071212,
-        1071742
+        1082245,
+        1082775
       ],
       "deflated": true
     },
@@ -3167,8 +3187,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1071809,
-        1072343
+        1082842,
+        1083376
       ],
       "deflated": true
     },
@@ -3179,8 +3199,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1072415,
-        1072829
+        1083448,
+        1083862
       ],
       "deflated": true
     },
@@ -3191,8 +3211,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1072904,
-        1073093
+        1083937,
+        1084126
       ],
       "deflated": true
     },
@@ -3203,8 +3223,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1073163,
-        1076785
+        1084196,
+        1087818
       ],
       "deflated": true
     },
@@ -3215,8 +3235,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1076851,
-        1077239
+        1087884,
+        1088272
       ],
       "deflated": true
     },
@@ -3227,8 +3247,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1077320,
-        1077514
+        1088353,
+        1088547
       ],
       "deflated": true
     },
@@ -3239,8 +3259,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1077584,
-        1077678
+        1088617,
+        1088711
       ],
       "deflated": true
     },
@@ -3251,8 +3271,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1077751,
-        1078254
+        1088784,
+        1089287
       ],
       "deflated": true
     },
@@ -3263,8 +3283,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1078337,
-        1078398
+        1089370,
+        1089431
       ],
       "deflated": true
     },
@@ -3275,8 +3295,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1078464,
-        1078765
+        1089497,
+        1089798
       ],
       "deflated": true
     },
@@ -3287,8 +3307,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1078833,
-        1079972
+        1089866,
+        1091005
       ],
       "deflated": true
     },
@@ -3299,8 +3319,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1080040,
-        1080253
+        1091073,
+        1091286
       ],
       "deflated": true
     },
@@ -3311,8 +3331,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1080321,
-        1081212
+        1091354,
+        1092245
       ],
       "deflated": true
     },
@@ -3323,8 +3343,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1081277,
-        1081446
+        1092310,
+        1092479
       ],
       "deflated": true
     },
@@ -3335,8 +3355,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1081522,
-        1081667
+        1092555,
+        1092700
       ],
       "deflated": true
     },
@@ -3347,8 +3367,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1081735,
-        1081769
+        1092768,
+        1092802
       ],
       "deflated": true
     },
@@ -3359,8 +3379,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1081850,
-        1082185
+        1092883,
+        1093218
       ],
       "deflated": true
     },
@@ -3371,8 +3391,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1082253,
-        1082651
+        1093286,
+        1093684
       ],
       "deflated": true
     },
@@ -3383,8 +3403,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1082716,
-        1083181
+        1093749,
+        1094214
       ],
       "deflated": true
     },
@@ -3395,8 +3415,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1083246,
-        1084188
+        1094279,
+        1095221
       ],
       "deflated": true
     },
@@ -3407,8 +3427,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1084253,
-        1084477
+        1095286,
+        1095510
       ],
       "deflated": true
     },
@@ -3419,8 +3439,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1084552,
-        1088956
+        1095585,
+        1099989
       ],
       "deflated": true
     },
@@ -3431,8 +3451,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1089025,
-        1089483
+        1100058,
+        1100516
       ],
       "deflated": true
     },
@@ -3443,8 +3463,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1089552,
-        1091553
+        1100585,
+        1102586
       ],
       "deflated": true
     },
@@ -3455,8 +3475,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1091616,
-        1091832
+        1102649,
+        1102865
       ],
       "deflated": true
     },
@@ -3467,8 +3487,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1091904,
-        1091934
+        1102937,
+        1102967
       ],
       "deflated": true
     },
@@ -3479,8 +3499,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1092006,
-        1092287
+        1103039,
+        1103320
       ],
       "deflated": true
     },
@@ -3491,8 +3511,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1092360,
-        1093088
+        1103393,
+        1104121
       ],
       "deflated": true
     },
@@ -3503,8 +3523,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1093159,
-        1093385
+        1104192,
+        1104418
       ],
       "deflated": true
     },
@@ -3515,8 +3535,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1093456,
-        1093716
+        1104489,
+        1104749
       ],
       "deflated": true
     },
@@ -3527,8 +3547,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1093788,
-        1093960
+        1104821,
+        1104993
       ],
       "deflated": true
     },
@@ -3539,8 +3559,8 @@
       "overwrite": false,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1094027,
-        1094376
+        1105060,
+        1105409
       ],
       "deflated": true
     },
@@ -3551,8 +3571,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1094463,
-        1094550
+        1105496,
+        1105583
       ],
       "deflated": true
     },
@@ -3563,8 +3583,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1094622,
-        1094697
+        1105655,
+        1105730
       ],
       "deflated": true
     },
@@ -3575,8 +3595,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1094782,
-        1096744
+        1105815,
+        1107777
       ],
       "deflated": true
     },
@@ -3587,8 +3607,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1096837,
-        1098302
+        1107870,
+        1109335
       ],
       "deflated": true
     },
@@ -3599,8 +3619,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1098398,
-        1099821
+        1109431,
+        1110854
       ],
       "deflated": true
     },
@@ -3611,8 +3631,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1099916,
-        1114821
+        1110949,
+        1125854
       ],
       "deflated": true
     },
@@ -3623,8 +3643,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1114917,
-        1116760
+        1125950,
+        1127793
       ],
       "deflated": true
     },
@@ -3635,8 +3655,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1116824,
-        1117054
+        1127857,
+        1128087
       ],
       "deflated": true
     },
@@ -3647,8 +3667,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1117119,
-        1117349
+        1128152,
+        1128382
       ],
       "deflated": true
     },
@@ -3659,8 +3679,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1117418,
-        1117456
+        1128451,
+        1128489
       ],
       "deflated": true
     },
@@ -3671,8 +3691,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1117518,
-        1117914
+        1128551,
+        1128947
       ],
       "deflated": true
     },
@@ -3683,8 +3703,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1117979,
-        1118478
+        1129012,
+        1129511
       ],
       "deflated": true
     },
@@ -3695,8 +3715,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1118540,
-        1118688
+        1129573,
+        1129721
       ],
       "deflated": true
     },
@@ -3707,8 +3727,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1118751,
-        1119736
+        1129784,
+        1130769
       ],
       "deflated": true
     },
@@ -3719,8 +3739,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1119802,
-        1122706
+        1130835,
+        1133739
       ],
       "deflated": true
     },
@@ -3738,8 +3758,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1122843,
-        1123064
+        1133876,
+        1134097
       ],
       "deflated": true
     },
@@ -3750,8 +3770,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1123157,
-        1123174
+        1134190,
+        1134207
       ],
       "deflated": true
     },
@@ -3762,8 +3782,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1123269,
-        1123343
+        1134302,
+        1134376
       ],
       "deflated": true
     },
@@ -3774,8 +3794,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1123430,
-        1132808
+        1134463,
+        1143841
       ],
       "deflated": true
     },
@@ -3786,8 +3806,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1132896,
-        1134639
+        1143929,
+        1145672
       ],
       "deflated": true
     },
@@ -3798,8 +3818,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1134750,
-        1134809
+        1145783,
+        1145842
       ],
       "deflated": true
     },
@@ -3810,8 +3830,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1134909,
-        1135041
+        1145942,
+        1146074
       ],
       "deflated": true
     },
@@ -3822,8 +3842,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1135150,
-        1135284
+        1146183,
+        1146317
       ],
       "deflated": true
     },
@@ -3834,8 +3854,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1135391,
-        1135523
+        1146424,
+        1146556
       ],
       "deflated": true
     },
@@ -3846,8 +3866,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1135634,
-        1135765
+        1146667,
+        1146798
       ],
       "deflated": true
     },
@@ -3858,8 +3878,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1135874,
-        1136011
+        1146907,
+        1147044
       ],
       "deflated": true
     },
@@ -3870,8 +3890,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1136102,
-        1136119
+        1147135,
+        1147152
       ],
       "deflated": true
     },
@@ -3882,8 +3902,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1136204,
-        1145582
+        1147237,
+        1156615
       ],
       "deflated": true
     },
@@ -3894,8 +3914,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1145668,
-        1147585
+        1156701,
+        1158618
       ],
       "deflated": true
     },
@@ -3906,8 +3926,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1147687,
-        1148018
+        1158720,
+        1159051
       ],
       "deflated": true
     },
@@ -3918,8 +3938,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1148127,
-        1148673
+        1159160,
+        1159706
       ],
       "deflated": true
     },
@@ -3930,8 +3950,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1148785,
-        1149420
+        1159818,
+        1160453
       ],
       "deflated": true
     },
@@ -3942,8 +3962,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1149523,
-        1150467
+        1160556,
+        1161500
       ],
       "deflated": true
     },
@@ -3954,8 +3974,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1150577,
-        1151133
+        1161610,
+        1162166
       ],
       "deflated": true
     },
@@ -3966,8 +3986,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1151248,
-        1151951
+        1162281,
+        1162984
       ],
       "deflated": true
     },
@@ -3978,8 +3998,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1152054,
-        1152291
+        1163087,
+        1163324
       ],
       "deflated": true
     },
@@ -3990,8 +4010,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1152395,
-        1153625
+        1163428,
+        1164658
       ],
       "deflated": true
     },
@@ -4002,8 +4022,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1153734,
-        1154216
+        1164767,
+        1165249
       ],
       "deflated": true
     },
@@ -4014,8 +4034,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1154298,
-        1155142
+        1165331,
+        1166175
       ],
       "deflated": true
     },
@@ -4026,8 +4046,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1155217,
-        1160048
+        1166250,
+        1171081
       ],
       "deflated": true
     },
@@ -4038,8 +4058,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1160115,
-        1197676
+        1171148,
+        1208709
       ],
       "deflated": true
     },
@@ -4050,8 +4070,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1197750,
-        1199163
+        1208783,
+        1210196
       ],
       "deflated": true
     },
@@ -4062,8 +4082,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1199239,
-        1200751
+        1210272,
+        1211784
       ],
       "deflated": true
     },
@@ -4074,8 +4094,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1200830,
-        1201632
+        1211863,
+        1212665
       ],
       "deflated": true
     },
@@ -4086,8 +4106,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1201707,
-        1202294
+        1212740,
+        1213327
       ],
       "deflated": true
     },
@@ -4098,8 +4118,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1202367,
-        1202849
+        1213400,
+        1213882
       ],
       "deflated": true
     },
@@ -4110,8 +4130,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1202924,
-        1206487
+        1213957,
+        1217520
       ],
       "deflated": true
     },
@@ -4122,8 +4142,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1206562,
-        1217828
+        1217595,
+        1228861
       ],
       "deflated": true
     },
@@ -4134,8 +4154,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1217889,
-        1219538
+        1228922,
+        1230571
       ],
       "deflated": true
     },
@@ -4146,8 +4166,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1219603,
-        1219878
+        1230636,
+        1230911
       ],
       "deflated": true
     },
@@ -4158,8 +4178,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1219941,
-        1220090
+        1230974,
+        1231123
       ],
       "deflated": true
     },
@@ -4170,8 +4190,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1220156,
-        1220199
+        1231189,
+        1231232
       ],
       "deflated": true
     },
@@ -4182,8 +4202,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1220265,
-        1220379
+        1231298,
+        1231412
       ],
       "deflated": true
     },
@@ -4194,8 +4214,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1220442,
-        1220526
+        1231475,
+        1231559
       ],
       "deflated": true
     },
@@ -4206,8 +4226,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1220595,
-        1220991
+        1231628,
+        1232024
       ],
       "deflated": true
     },
@@ -4218,8 +4238,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1221068,
-        1221844
+        1232101,
+        1232877
       ],
       "deflated": true
     },
@@ -4230,8 +4250,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1221921,
-        1222047
+        1232954,
+        1233080
       ],
       "deflated": true
     },
@@ -4242,8 +4262,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1222124,
-        1224938
+        1233157,
+        1235971
       ],
       "deflated": true
     },
@@ -4254,8 +4274,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1224998,
-        1225042
+        1236031,
+        1236075
       ],
       "deflated": true
     },
@@ -4266,8 +4286,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1225117,
-        1226029
+        1236150,
+        1237062
       ],
       "deflated": true
     },
@@ -4278,8 +4298,8 @@
       "overwrite": false,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1226114,
-        1226159
+        1237147,
+        1237192
       ],
       "deflated": true
     },
@@ -4290,8 +4310,8 @@
       "overwrite": false,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1226242,
-        1226285
+        1237275,
+        1237318
       ],
       "deflated": true
     },
@@ -4302,8 +4322,8 @@
       "overwrite": false,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1226366,
-        1226772
+        1237399,
+        1237805
       ],
       "deflated": true
     },
@@ -4314,8 +4334,8 @@
       "overwrite": false,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1226849,
-        1226852
+        1237882,
+        1237885
       ],
       "deflated": true
     },
@@ -4326,8 +4346,8 @@
       "overwrite": false,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1226937,
-        1228781
+        1237970,
+        1239814
       ],
       "deflated": true
     },
@@ -4338,8 +4358,8 @@
       "overwrite": false,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1228866,
-        1230235
+        1239899,
+        1241268
       ],
       "deflated": true
     },
@@ -4350,8 +4370,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1230306,
-        1231416
+        1241339,
+        1242449
       ],
       "deflated": true
     },
@@ -4362,8 +4382,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1231481,
-        1232494
+        1242514,
+        1243527
       ],
       "deflated": true
     },
@@ -4374,8 +4394,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1232552,
-        1232736
+        1243585,
+        1243769
       ],
       "deflated": true
     },
@@ -4386,8 +4406,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1232820,
-        1233333
+        1243853,
+        1244366
       ],
       "deflated": true
     },
@@ -4398,8 +4418,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1233409,
-        1233516
+        1244442,
+        1244549
       ],
       "deflated": true
     },
@@ -4410,8 +4430,8 @@
       "overwrite": false,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1233576,
-        1234370
+        1244609,
+        1245403
       ],
       "deflated": true
     },
@@ -4422,8 +4442,8 @@
       "overwrite": false,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1234432,
-        1234503
+        1245465,
+        1245536
       ],
       "deflated": true
     },
@@ -4434,8 +4454,8 @@
       "overwrite": false,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1234552,
-        1237420
+        1245585,
+        1248453
       ],
       "deflated": true
     },
@@ -4446,8 +4466,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1237494,
-        1237497
+        1248527,
+        1248530
       ],
       "deflated": true
     },
@@ -4458,8 +4478,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1237546,
-        1287444
+        1248579,
+        1298477
       ]
     },
     {
@@ -4469,8 +4489,8 @@
       "overwrite": false,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1287496,
-        1290889
+        1298529,
+        1301922
       ],
       "deflated": true
     },
@@ -4481,8 +4501,8 @@
       "overwrite": false,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1290941,
-        1292997
+        1301974,
+        1304030
       ],
       "deflated": true
     },
@@ -4493,8 +4513,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1293065,
-        1293091
+        1304098,
+        1304124
       ],
       "deflated": true
     },
@@ -4505,8 +4525,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1293179,
-        1293234
+        1304212,
+        1304267
       ],
       "deflated": true
     },
@@ -4517,8 +4537,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1293323,
-        1300605
+        1304356,
+        1311638
       ],
       "deflated": true
     },
@@ -4529,8 +4549,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1300694,
-        1302671
+        1311727,
+        1313704
       ],
       "deflated": true
     },
@@ -4541,8 +4561,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1302757,
-        1302959
+        1313790,
+        1313992
       ],
       "deflated": true
     },
@@ -4553,8 +4573,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1303030,
-        1303398
+        1314063,
+        1314431
       ],
       "deflated": true
     },
@@ -4565,8 +4585,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1303494,
-        1338436
+        1314527,
+        1349469
       ]
     },
     {
@@ -4576,8 +4596,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1338532,
-        1368833
+        1349565,
+        1379866
       ]
     },
     {
@@ -4587,8 +4607,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1368929,
-        1397453
+        1379962,
+        1408486
       ]
     },
     {
@@ -4598,8 +4618,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1397545,
-        1563978
+        1408578,
+        1575011
       ]
     },
     {
@@ -4609,8 +4629,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1564078,
-        1973149
+        1575111,
+        1984182
       ]
     },
     {
@@ -4620,8 +4640,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        1973250,
-        2589356
+        1984283,
+        2600389
       ]
     },
     {
@@ -4631,8 +4651,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        2589457,
-        3009731
+        2600490,
+        3020764
       ]
     },
     {
@@ -4642,8 +4662,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        3009832,
-        3140700
+        3020865,
+        3151733
       ]
     },
     {
@@ -4653,8 +4673,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        3140809,
-        3517280
+        3151842,
+        3528313
       ]
     },
     {
@@ -4664,8 +4684,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        3517368,
-        6214981
+        3528401,
+        6226014
       ]
     },
     {
@@ -4675,8 +4695,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        6215096,
-        8403000
+        6226129,
+        8414033
       ]
     },
     {
@@ -4686,8 +4706,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        8403115,
-        10650065
+        8414148,
+        10661098
       ]
     },
     {
@@ -4697,8 +4717,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        10650149,
-        19526067
+        10661182,
+        19537100
       ]
     },
     {
@@ -4708,8 +4728,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        19526161,
-        21843373
+        19537194,
+        21854406
       ]
     },
     {
@@ -4719,8 +4739,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        21843467,
-        25214906
+        21854500,
+        25225939
       ]
     },
     {
@@ -4730,8 +4750,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        25215000,
-        26558796
+        25226033,
+        26569829
       ]
     },
     {
@@ -4741,8 +4761,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        26558890,
-        27127321
+        26569923,
+        27138354
       ]
     },
     {
@@ -4752,8 +4772,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        27127406,
-        27149522
+        27138439,
+        27160555
       ]
     },
     {
@@ -4763,8 +4783,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        27149621,
-        27917213
+        27160654,
+        27928246
       ]
     },
     {
@@ -4774,8 +4794,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        27917313,
-        29522962
+        27928346,
+        29533995
       ]
     },
     {
@@ -4785,8 +4805,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        29523061,
-        30262185
+        29534094,
+        30273218
       ]
     },
     {
@@ -4796,8 +4816,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        30262284,
-        31930386
+        30273317,
+        31941419
       ]
     },
     {
@@ -4807,8 +4827,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        31930482,
-        32442428
+        31941515,
+        32453461
       ]
     },
     {
@@ -4818,8 +4838,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        32442524,
-        34799610
+        32453557,
+        34810643
       ]
     },
     {
@@ -4829,8 +4849,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        34799710,
-        35494858
+        34810743,
+        35505891
       ]
     },
     {
@@ -4840,8 +4860,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        35494954,
-        36302224
+        35505987,
+        36313257
       ]
     },
     {
@@ -4851,8 +4871,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        36302324,
-        37670127
+        36313357,
+        37681160
       ]
     },
     {
@@ -4862,8 +4882,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        37670226,
-        38034970
+        37681259,
+        38046003
       ]
     },
     {
@@ -4873,8 +4893,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        38035069,
-        39338322
+        38046102,
+        39349355
       ]
     },
     {
@@ -4884,8 +4904,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        39338407,
-        39699002
+        39349440,
+        39710035
       ]
     },
     {
@@ -4895,8 +4915,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        39699087,
-        43954799
+        39710120,
+        43965832
       ]
     },
     {
@@ -4906,8 +4926,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        43954898,
-        44443380
+        43965931,
+        44454413
       ]
     },
     {
@@ -4917,8 +4937,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        44443489,
-        54789110
+        44454522,
+        54800143
       ]
     },
     {
@@ -4928,8 +4948,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        54789219,
-        56688102
+        54800252,
+        56699135
       ]
     },
     {
@@ -4939,8 +4959,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        56688211,
-        59952846
+        56699244,
+        59963879
       ]
     },
     {
@@ -4950,8 +4970,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        59952929,
-        59953117
+        59963962,
+        59964150
       ],
       "deflated": true
     },
@@ -4962,8 +4982,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        59953219,
-        60160034
+        59964252,
+        60171067
       ]
     },
     {
@@ -4973,8 +4993,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        60160136,
-        60304548
+        60171169,
+        60315581
       ]
     },
     {
@@ -4984,8 +5004,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        60304650,
-        60446921
+        60315683,
+        60457954
       ]
     },
     {
@@ -4995,8 +5015,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        60447023,
-        60604228
+        60458056,
+        60615261
       ]
     },
     {
@@ -5006,8 +5026,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        60604330,
-        60777693
+        60615363,
+        60788726
       ]
     },
     {
@@ -5017,8 +5037,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        60777795,
-        60941880
+        60788828,
+        60952913
       ]
     },
     {
@@ -5028,8 +5048,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        60941982,
-        61146087
+        60953015,
+        61157120
       ]
     },
     {
@@ -5039,8 +5059,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        61146189,
-        61308789
+        61157222,
+        61319822
       ]
     },
     {
@@ -5050,8 +5070,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        61308891,
-        61404136
+        61319924,
+        61415169
       ]
     },
     {
@@ -5061,8 +5081,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        61404238,
-        61528933
+        61415271,
+        61539966
       ]
     },
     {
@@ -5072,8 +5092,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        61529035,
-        61688973
+        61540068,
+        61700006
       ]
     },
     {
@@ -5083,8 +5103,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        61689075,
-        61851275
+        61700108,
+        61862308
       ]
     },
     {
@@ -5094,8 +5114,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        61851377,
-        62020108
+        61862410,
+        62031141
       ]
     },
     {
@@ -5105,8 +5125,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        62020210,
-        62156511
+        62031243,
+        62167544
       ]
     },
     {
@@ -5116,8 +5136,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        62156613,
-        62412504
+        62167646,
+        62423537
       ]
     },
     {
@@ -5127,8 +5147,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        62412606,
-        62735297
+        62423639,
+        62746330
       ]
     },
     {
@@ -5138,8 +5158,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        62735399,
-        62854120
+        62746432,
+        62865153
       ]
     },
     {
@@ -5149,8 +5169,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        62854222,
-        63093907
+        62865255,
+        63104940
       ]
     },
     {
@@ -5160,8 +5180,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        63094009,
-        63220131
+        63105042,
+        63231164
       ]
     },
     {
@@ -5171,8 +5191,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        63220233,
-        63393603
+        63231266,
+        63404636
       ]
     },
     {
@@ -5182,8 +5202,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        63393685,
-        65151065
+        63404718,
+        65162098
       ]
     },
     {
@@ -5193,8 +5213,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        65151150,
-        67143014
+        65162183,
+        67154047
       ]
     },
     {
@@ -5204,8 +5224,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        67143096,
-        67429778
+        67154129,
+        67440811
       ]
     },
     {
@@ -5215,8 +5235,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        67429883,
-        67690122
+        67440916,
+        67701155
       ]
     },
     {
@@ -5226,8 +5246,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        67690227,
-        67777009
+        67701260,
+        67788042
       ]
     },
     {
@@ -5237,8 +5257,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        67777114,
-        68000193
+        67788147,
+        68011226
       ]
     },
     {
@@ -5248,8 +5268,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        68000295,
-        68087656
+        68011328,
+        68098689
       ]
     },
     {
@@ -5259,8 +5279,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        68087758,
-        68221727
+        68098791,
+        68232760
       ]
     },
     {
@@ -5270,8 +5290,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        68221829,
-        68403662
+        68232862,
+        68414695
       ]
     },
     {
@@ -5281,8 +5301,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        68403764,
-        68523197
+        68414797,
+        68534230
       ]
     },
     {
@@ -5292,8 +5312,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        68523299,
-        68677093
+        68534332,
+        68688126
       ]
     },
     {
@@ -5303,8 +5323,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        68677195,
-        68847313
+        68688228,
+        68858346
       ]
     },
     {
@@ -5314,8 +5334,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        68847415,
-        69041089
+        68858448,
+        69052122
       ]
     },
     {
@@ -5325,8 +5345,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        69041191,
-        69162506
+        69052224,
+        69173539
       ]
     },
     {
@@ -5336,8 +5356,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        69162611,
-        69257313
+        69173644,
+        69268346
       ]
     },
     {
@@ -5347,8 +5367,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        69257417,
-        69358042
+        69268450,
+        69369075
       ]
     },
     {
@@ -5358,8 +5378,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        69358147,
-        69648756
+        69369180,
+        69659789
       ]
     },
     {
@@ -5369,8 +5389,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        69648861,
-        69729445
+        69659894,
+        69740478
       ]
     },
     {
@@ -5380,8 +5400,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        69729550,
-        69824397
+        69740583,
+        69835430
       ]
     },
     {
@@ -5391,8 +5411,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        69824502,
-        70081672
+        69835535,
+        70092705
       ]
     },
     {
@@ -5402,8 +5422,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        70081776,
-        70167371
+        70092809,
+        70178404
       ]
     },
     {
@@ -5413,8 +5433,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        70167497,
-        70330711
+        70178530,
+        70341744
       ]
     },
     {
@@ -5424,8 +5444,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        70330837,
-        70449244
+        70341870,
+        70460277
       ]
     },
     {
@@ -5435,8 +5455,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        70449370,
-        70615878
+        70460403,
+        70626911
       ]
     },
     {
@@ -5446,8 +5466,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        70616004,
-        70803964
+        70627037,
+        70814997
       ]
     },
     {
@@ -5457,8 +5477,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        70804090,
-        71605652
+        70815123,
+        71616685
       ]
     },
     {
@@ -5468,8 +5488,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        71605733,
-        71605948
+        71616766,
+        71616981
       ],
       "deflated": true
     },
@@ -5480,8 +5500,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        71606032,
-        75664383
+        71617065,
+        75675416
       ]
     },
     {
@@ -5491,8 +5511,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        75664471,
-        78474398
+        75675504,
+        78485431
       ]
     },
     {
@@ -5502,8 +5522,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        78474482,
-        79119922
+        78485515,
+        79130955
       ]
     },
     {
@@ -5513,8 +5533,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        79120014,
-        79271132
+        79131047,
+        79282165
       ]
     },
     {
@@ -5524,8 +5544,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        79271218,
-        79885656
+        79282251,
+        79896689
       ]
     },
     {
@@ -5535,8 +5555,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        79885752,
-        80382852
+        79896785,
+        80393885
       ]
     },
     {
@@ -5546,8 +5566,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        80382945,
-        81511957
+        80393978,
+        81522990
       ]
     },
     {
@@ -5557,8 +5577,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        81512045,
-        82072386
+        81523078,
+        82083419
       ]
     },
     {
@@ -5568,8 +5588,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        82072470,
-        82072615
+        82083503,
+        82083648
       ],
       "deflated": true
     },
@@ -5580,8 +5600,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        82072696,
-        84488365
+        82083729,
+        84499398
       ]
     },
     {
@@ -5591,8 +5611,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        84488452,
-        86384248
+        84499485,
+        86395281
       ]
     },
     {
@@ -5602,8 +5622,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        86384346,
-        89391392
+        86395379,
+        89402425
       ]
     },
     {
@@ -5613,8 +5633,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        89391482,
-        91895773
+        89402515,
+        91906806
       ]
     },
     {
@@ -5624,8 +5644,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        91895853,
-        93154361
+        91906886,
+        93165394
       ]
     },
     {
@@ -5635,8 +5655,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        93154428,
-        93156755
+        93165461,
+        93167788
       ],
       "deflated": true
     },
@@ -5647,8 +5667,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        93156838,
-        93889926
+        93167871,
+        93900959
       ]
     },
     {
@@ -5658,8 +5678,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        93890020,
-        95601395
+        93901053,
+        95612428
       ]
     },
     {
@@ -5669,8 +5689,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        95601495,
-        96967878
+        95612528,
+        96978911
       ]
     },
     {
@@ -5680,8 +5700,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        96967967,
-        97109803
+        96979000,
+        97120836
       ]
     },
     {
@@ -5691,8 +5711,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        97109899,
-        99265043
+        97120932,
+        99276076
       ]
     },
     {
@@ -5702,8 +5722,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        99265125,
-        99265415
+        99276158,
+        99276448
       ],
       "deflated": true
     },
@@ -5714,8 +5734,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        99265506,
-        100555505
+        99276539,
+        100566538
       ]
     },
     {
@@ -5725,8 +5745,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        100555593,
-        100877402
+        100566626,
+        100888435
       ]
     },
     {
@@ -5736,8 +5756,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        100877493,
-        107317089
+        100888526,
+        107328122
       ]
     },
     {
@@ -5747,8 +5767,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        107317179,
-        113115933
+        107328212,
+        113126966
       ]
     },
     {
@@ -5758,8 +5778,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        113116018,
-        115740687
+        113127051,
+        115751720
       ]
     },
     {
@@ -5769,8 +5789,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        115740772,
-        115742309
+        115751805,
+        115753342
       ],
       "deflated": true
     },
@@ -5781,8 +5801,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        115742392,
-        118027771
+        115753425,
+        118038804
       ]
     },
     {
@@ -5792,8 +5812,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        118027855,
-        118385475
+        118038888,
+        118396508
       ]
     },
     {
@@ -5803,8 +5823,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        118385568,
-        119050650
+        118396601,
+        119061683
       ]
     },
     {
@@ -5814,8 +5834,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        119050735,
-        119050913
+        119061768,
+        119061946
       ],
       "deflated": true
     },
@@ -5826,8 +5846,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        119051003,
-        119845717
+        119062036,
+        119856750
       ]
     },
     {
@@ -5837,8 +5857,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        119845807,
-        120640521
+        119856840,
+        120651554
       ]
     },
     {
@@ -5848,8 +5868,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        120640608,
-        139643508
+        120651641,
+        139654541
       ]
     },
     {
@@ -5859,8 +5879,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        139643594,
-        164170265
+        139654627,
+        164181298
       ]
     },
     {
@@ -5870,8 +5890,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        164170336,
-        164171066
+        164181369,
+        164182099
       ],
       "deflated": true
     },
@@ -5882,8 +5902,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        164171167,
-        170703647
+        164182200,
+        170714680
       ]
     },
     {
@@ -5893,8 +5913,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        170703734,
-        174946765
+        170714767,
+        174957798
       ]
     },
     {
@@ -5904,8 +5924,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        174946849,
-        174947103
+        174957882,
+        174958136
       ],
       "deflated": true
     },
@@ -5916,8 +5936,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        174947190,
-        174947322
+        174958223,
+        174958355
       ],
       "deflated": true
     },
@@ -5928,8 +5948,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        174947398,
-        174947659
+        174958431,
+        174958692
       ],
       "deflated": true
     },
@@ -5940,8 +5960,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        174947741,
-        175884611
+        174958774,
+        175895644
       ]
     },
     {
@@ -5951,8 +5971,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        175884687,
-        175910688
+        175895720,
+        175921721
       ]
     },
     {
@@ -5962,8 +5982,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        175910755,
-        177088092
+        175921788,
+        177099125
       ]
     },
     {
@@ -5973,8 +5993,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        177088173,
-        182636992
+        177099206,
+        182648025
       ]
     },
     {
@@ -5984,8 +6004,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        182637056,
-        182775410
+        182648089,
+        182786443
       ]
     },
     {
@@ -5995,8 +6015,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        182775496,
-        183891408
+        182786529,
+        183902441
       ]
     },
     {
@@ -6006,8 +6026,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        183891478,
-        184073790
+        183902511,
+        184084823
       ]
     },
     {
@@ -6017,8 +6037,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        184073864,
-        184188303
+        184084897,
+        184199336
       ]
     },
     {
@@ -6028,8 +6048,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        184188378,
-        184553903
+        184199411,
+        184564936
       ]
     },
     {
@@ -6039,8 +6059,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        184553980,
-        184865337
+        184565013,
+        184876370
       ]
     },
     {
@@ -6050,8 +6070,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        184865420,
-        185296116
+        184876453,
+        185307149
       ]
     },
     {
@@ -6061,8 +6081,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        185296192,
-        185870615
+        185307225,
+        185881648
       ]
     },
     {
@@ -6072,8 +6092,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        185870683,
-        185981926
+        185881716,
+        185992959
       ]
     },
     {
@@ -6083,8 +6103,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        185982000,
-        186737646
+        185993033,
+        186748679
       ]
     },
     {
@@ -6094,8 +6114,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        186737718,
-        186817961
+        186748751,
+        186828994
       ]
     },
     {
@@ -6105,8 +6125,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        186818040,
-        186882021
+        186829073,
+        186893054
       ]
     },
     {
@@ -6116,8 +6136,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        186882089,
-        186925257
+        186893122,
+        186936290
       ]
     },
     {
@@ -6127,8 +6147,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        186925331,
-        186954405
+        186936364,
+        186965438
       ]
     },
     {
@@ -6138,8 +6158,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        186954476,
-        202969127
+        186965509,
+        202980160
       ]
     },
     {
@@ -6149,8 +6169,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        202969194,
-        203452871
+        202980227,
+        203463904
       ]
     },
     {
@@ -6160,8 +6180,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        203452944,
-        219646914
+        203463977,
+        219657947
       ]
     },
     {
@@ -6171,8 +6191,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        219646983,
-        219985606
+        219658016,
+        219996639
       ]
     },
     {
@@ -6182,8 +6202,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        219985686,
-        220791888
+        219996719,
+        220802921
       ]
     },
     {
@@ -6193,8 +6213,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        220791954,
-        221261711
+        220802987,
+        221272744
       ]
     },
     {
@@ -6204,8 +6224,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        221261781,
-        221261902
+        221272814,
+        221272935
       ],
       "deflated": true
     },
@@ -6216,8 +6236,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        221261971,
-        221462717
+        221273004,
+        221473750
       ]
     },
     {
@@ -6227,8 +6247,8 @@
       "overwrite": true,
       "url": "https://github.com/funx233/mewormanysmp/releases/download/v1.0.0/Mewormany-SMP-PrismLauncher.zip",
       "range": [
-        221462799,
-        221463012
+        221473832,
+        221474045
       ],
       "deflated": true
     },
